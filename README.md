@@ -63,19 +63,10 @@ tell how many people actually use it and what's breaking. You can turn both off 
 **Settings → Privacy → Help improve the app**. Crash reports go to Sentry and carry
 a stack trace, the app version, and the platform — never file paths or contents.
 
-## License
+---
 
 Copyright (c) 2026 Wassim Gharbi and Floodlight contributors.
 
-Licensed under the [PolyForm Noncommercial License 1.0.0](LICENSE).
-You may use, modify, and share Floodlight for noncommercial purposes only, and
-you must retain the required copyright notice. Commercial use (including
-reselling or redistributing the software for a fee) is not permitted under
-this license. Contact the author for commercial licensing.
-
----
-
-[![License: PolyForm Noncommercial](https://img.shields.io/badge/license-PolyForm%20Noncommercial-111?style=flat-square)](LICENSE)
 [![Platforms](https://img.shields.io/badge/platforms-Web%20·%20macOS%20·%20Windows%20·%20Linux-111?style=flat-square)](#download)
 [![Electron](https://img.shields.io/badge/Electron-42-111?style=flat-square&logo=electron&logoColor=9FEAF9)](https://www.electronjs.org/)
 
