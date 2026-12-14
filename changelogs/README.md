@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.32 · See what changed after an update](v0.1.32/)
+
+Revisit illustrated release highlights in Settings → What’s new.
+
+[![Release highlights in Settings](v0.1.32/whats-new.png)](v0.1.32/)
+
 ### [0.1.31 · A cleaner folder view](v0.1.31/)
 
 Hide dotfiles by default and show them when you need them.
