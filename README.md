@@ -21,7 +21,7 @@ Floodlight is a **system-wide visual search engine**. It takes the same keyboard
 
 See [floodlight.pro](https://floodlight.pro) or the [Releases](https://github.com/wassgha/floodlight-releases/releases) page.
 
-Desktop builds auto-update from GitHub Releases.
+Desktop builds auto-update from GitHub Releases. [See what’s new](changelogs/).
 
 - 🔒 **Private by design** — no auth, no uploads; indexing and search stay on-device
 - 🔎 **Floating search** — `⌘⇧Space` / `Ctrl+Shift+Space` by default; configurable in Settings → Keyboard
