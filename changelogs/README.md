@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.33 · Search and tag files together](v0.1.33/)
+
+Invite teammates to shared drives, resume uploads and scrub through sharper video previews.
+
+[![Sharing a team drive with viewers and editors](v0.1.33/share.png)](v0.1.33/)
+
 ### [0.1.32 · See what changed after an update](v0.1.32/)
 
 Revisit illustrated release highlights in Settings → What’s new.
