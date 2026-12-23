@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.35 · Play videos in the preview pane](v0.1.35/)
+
+Open a video to start playback and see its thumbnail while the preview loads.
+
+[![A sample canoe video playing in the file preview pane](v0.1.35/video-preview.png)](v0.1.35/)
+
 ### [0.1.34 · Choose video quality](v0.1.34/)
 
 Switch between preview and original quality in team drives and track uploads in a compact panel.
