@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.34 · Choose video quality](v0.1.34/)
+
+Switch between preview and original quality in team drives and track uploads in a compact panel.
+
+[![Upload progress for three videos in a team drive](v0.1.34/uploads.png)](v0.1.34/)
+
 ### [0.1.33 · Search and tag files together](v0.1.33/)
 
 Invite teammates to shared drives, resume uploads and scrub through sharper video previews.
