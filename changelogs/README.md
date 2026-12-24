@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.36 · Open Team Drives in other apps](v0.1.36/)
+
+Browse read-only Team Drives from your computer, search by thumbnail and adjust video playback speed.
+
+[![Playback speed menu over a sample color bars video](v0.1.36/playback.png)](v0.1.36/)
+
 ### [0.1.35 · Play videos in the preview pane](v0.1.35/)
 
 Open a video to start playback and see its thumbnail while the preview loads.
