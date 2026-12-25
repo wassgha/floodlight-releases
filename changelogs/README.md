@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.38 · Jump to a line in a video](v0.1.38/)
+
+Search video transcripts, click a line to start playback and preview files as you browse.
+
+[![Video transcript showing the current line and speaker names](v0.1.38/transcript.png)](v0.1.38/)
+
 ### [0.1.37 · Mount drives from the sidebar](v0.1.37/)
 
 Mount or eject Team Drives from the sidebar, open files directly from Finder Favorites and see folder changes without remounting on Mac.
