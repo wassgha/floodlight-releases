@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.37 · Mount drives from the sidebar](v0.1.37/)
+
+Mount or eject Team Drives from the sidebar, open files directly from Finder Favorites and see folder changes without remounting on Mac.
+
+[![Team Drives sidebar showing the Mount in Finder tooltip for Studio](v0.1.37/sidebar.png)](v0.1.37/)
+
 ### [0.1.36 · Open Team Drives in other apps](v0.1.36/)
 
 Browse read-only Team Drives from your computer, search by thumbnail and adjust video playback speed.
