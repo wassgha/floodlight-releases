@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.39 · Connect an AI assistant from Settings](v0.1.39/)
+
+Set up MCP anytime, drag files and folders together and work with Team Drives from the CLI and MCP.
+
+[![MCP setup for Claude Desktop, Codex and other clients](v0.1.39/mcp.png)](v0.1.39/)
+
 ### [0.1.38 · Jump to a line in a video](v0.1.38/)
 
 Search video transcripts, click a line to start playback and preview files as you browse.
