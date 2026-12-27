@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.42 · Keep your draft in view](v0.1.42/)
+
+Keep writing when you click away from a file, review comments below the preview and see who left feedback.
+
+[![A draft comment in the review panel](v0.1.42/draft.png)](v0.1.42/)
+
 ### [0.1.41 · Mention teammates in comments](v0.1.41/)
 
 Tag a teammate, jump to feedback on the timeline and open saved views and collections directly from the sidebar.
