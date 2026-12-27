@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.41 · Mention teammates in comments](v0.1.41/)
+
+Tag a teammate, jump to feedback on the timeline and open saved views and collections directly from the sidebar.
+
+[![Teammate suggestions in a video comment](v0.1.41/mentions.png)](v0.1.41/)
+
 ### [0.1.40 · Share files for review](v0.1.40/)
 
 Share Team Drive links, annotate frames, stack versions and organize files with saved views and collections.
