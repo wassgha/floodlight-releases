@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.40 · Share files for review](v0.1.40/)
+
+Share Team Drive links, annotate frames, stack versions and organize files with saved views and collections.
+
+[![Three cover designs in a version stack](v0.1.40/stack.png)](v0.1.40/)
+
 ### [0.1.39 · Connect an AI assistant from Settings](v0.1.39/)
 
 Set up MCP anytime, drag files and folders together and work with Team Drives from the CLI and MCP.
