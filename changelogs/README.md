@@ -2,6 +2,12 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.43 · Hand off a collection](v0.1.43/)
+
+Give clients one link to comment, download originals and see previous versions.
+
+[![Handoff permissions for the Summer selects collection](v0.1.43/handoff.png)](v0.1.43/)
+
 ### [0.1.42 · Keep your draft in view](v0.1.42/)
 
 Keep writing when you click away from a file, review comments below the preview and see who left feedback.
