@@ -2,6 +2,10 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.44 · Connect your assistant to Team Drives](v0.1.44/)
+
+Find similar shots, inspect frames and organize your picks with ChatGPT, Claude or Codex.
+
 ### [0.1.43 · Hand off a collection](v0.1.43/)
 
 Give clients one link to comment, download originals and see previous versions.
