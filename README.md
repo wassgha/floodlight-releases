@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://floodlight.pro/"><img width="80" height="80" alt="Floodlight logo" style="border-radius: 8px;" src="assets/logo.png" /></a><br/>
-  Search through folders visually. Fully offline, on your device.<br/><br/>
+  Search local folders offline or collaborate in shared cloud Team Drives.<br/><br/>
   <b>✨ Try it in the browser <a href="https://app.floodlight.pro/">app.floodlight.pro</a></b> or download the <a href="#download">Desktop App</a>
 </p>
 
@@ -23,7 +23,7 @@ See [floodlight.pro](https://floodlight.pro) or the [Releases](https://github.co
 
 Desktop builds auto-update from GitHub Releases. [See what’s new](changelogs/).
 
-- 🔒 **Private by design** — no auth, no uploads; indexing and search stay on-device
+- 🔒 **Private by design** — local indexing runs on your device. Signing in does not upload local folders.
 - 🔎 **Floating search** — `⌘⇧Space` / `Ctrl+Shift+Space` by default; configurable in Settings → Keyboard
 - 📁 **File browser** — locations, recents, list/grid, open and reveal in the OS
 - 🧠 **Visual index** — EmbeddingGemma 2 on-device for photos, PDFs, documents, audio, and video
@@ -48,7 +48,11 @@ Prefer the browser? Open the [web app](https://floodlight.pro). Pick a folder, b
 2. **Search** — type a query. Floodlight ranks photos, pages, audio windows, and video clips by meaning, with name matching while the model downloads.
 3. **Open** — results open in the OS, including “open at time” for audio and video. The overlay hides; the file manager can reveal the folder.
 
-Nothing about your files is uploaded. Crash reports and anonymous usage stats are opt-out in Settings.
+After the model downloads, you can search local folders offline. A free account lets you index more than 100 local files.
+
+Team Drives store and index uploads in the cloud. Searching a Team Drive sends your query to Floodlight. Drive members and people with review links can access files according to their permissions. A shared folder or collection can include files added later.
+
+Connected assistants can receive file details, transcripts and previews. Check the drives and permissions you grant before connecting a client.
 
 ## Browser support
 
@@ -58,10 +62,9 @@ Pick the folder again after a reload to give the browser access to the files.
 
 ## Telemetry
 
-By default, Floodlight reports anonymous usage stats and crash reports so we can
-tell how many people actually use it and what's breaking. You can turn both off in
-**Settings → Privacy → Help improve the app**. Crash reports go to Sentry and carry
-a stack trace, the app version, and the platform — never file paths or contents.
+Usage and crash reports are on by default. Usage events include a random installation ID and feature activity. They exclude file names, paths, contents and search text. Diagnostics can include error messages, stack traces and performance data.
+
+To turn off usage and crash reports, go to **Settings → Privacy → Help improve the app** and restart the app. Web analytics are separate. See the [Privacy Policy](https://www.floodlight.pro/privacy) for details.
 
 ---
 
