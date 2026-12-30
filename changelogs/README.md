@@ -2,9 +2,9 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
-### [0.1.46 · Upload folders to Team Drives](v0.1.46/)
+### [0.1.46 · Check for updates](v0.1.46/)
 
-Review access before connecting a chat app and see external drives appear automatically on macOS.
+Search with a shorter shortcut, upload folders to Team Drives and see external drives appear automatically on macOS.
 
 ### [0.1.45 · Browse connected drives](v0.1.45/)
 
