@@ -2,6 +2,10 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.46 · Upload folders to Team Drives](v0.1.46/)
+
+Review access before connecting a chat app and see external drives appear automatically on macOS.
+
 ### [0.1.45 · Browse connected drives](v0.1.45/)
 
 Find clips by frame rate, choose what your assistant can change and upload files straight to a collection.
