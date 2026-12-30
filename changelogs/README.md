@@ -2,6 +2,10 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.47 · Release notes in About](v0.1.47/)
+
+Search past updates, spot selected files more easily and sign in with a password or an email link.
+
 ### [0.1.46 · Check for updates](v0.1.46/)
 
 Search with a shorter shortcut, upload folders to Team Drives and see external drives appear automatically on macOS.
