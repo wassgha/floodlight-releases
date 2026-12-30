@@ -2,6 +2,10 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.45 · Browse connected drives](v0.1.45/)
+
+Find clips by frame rate, choose what your assistant can change and upload files straight to a collection.
+
 ### [0.1.44 · Connect your assistant to Team Drives](v0.1.44/)
 
 Find similar shots, inspect frames and organize your picks with ChatGPT, Claude or Codex.
