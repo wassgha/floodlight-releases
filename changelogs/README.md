@@ -2,6 +2,10 @@
 
 [Download Floodlight](https://floodlight.pro) · [All releases](https://github.com/wassgha/floodlight-releases/releases)
 
+### [0.1.49 · Find the same person in other shots](v0.1.49/)
+
+Browse faces across photos and videos, correct groups and search for objects your agents find.
+
 ### [0.1.48 · See which files failed to index](v0.1.48/)
 
 Find files that need attention, index long PDFs in one scan and find ProRes footage on Mac.
